@@ -4,6 +4,8 @@ Versions of the **APK** (the [VERSION](VERSION) file); the addon gets the same v
 
 ## [Unreleased]
 
+## [0.3.0] — 2026-12-25
+
 - **TorBox:** like Real-Debrid, a TorBox token lets RightSubs find the video you are playing in your account (by name and size) and read its fps and embedded subtitle. Token field in the credentials form and in "Fill in on your phone"; both services can be filled in.
 - **More translation services:** Gemini and OpenRouter join DeepL as the last-resort translator. A new **AI translation** page (main screen) explains how it works, sets the order (1st/2nd/3rd) and holds the three keys; when a service runs out of quota or fails, the next one finishes the subtitle (what it already translated is kept). Keys go in the credentials form and in "Fill in on your phone". The AI notice in the subtitle names the service that translated, and the status line shows OpenRouter's free requests used today.
 - **Wrong-episode subtitles skipped:** a subtitle whose last line ends before 60% of the video's length is from another episode or cut, so it is skipped and the next one is tried.
